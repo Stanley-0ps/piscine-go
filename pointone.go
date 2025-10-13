@@ -1,4 +1,4 @@
-package pointone
+package main
 
 import "fmt"
 
