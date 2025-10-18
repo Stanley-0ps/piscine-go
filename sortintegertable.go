@@ -1,12 +1,18 @@
 package piscine
 
-import (
-	"fmt"
-	"piscine"
-)
-
-func main() {
-	s := []int{5, 4, 3, 2, 1, 0}
-	piscine.SortIntegerTable(s)
-	fmt.Println(s)
+func SortIntegerTable(table []int) {
+	n := len(table)
+	for i := 0; i < n-1; i++ {
+		swapped := false
+		for j := 0; j < n-i-1; j++ {
+			if table[j] > table[j+1] {
+				table[j], table[j+1] = table[j+1], table[j]
+				swapped = true
+			}
+		}
+		// If no swaps occurred, the slice is already sorted
+		if !swapped {
+			break
+		}
+	}
 }
