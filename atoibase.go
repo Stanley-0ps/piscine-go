@@ -1,4 +1,4 @@
-package main
+package piscine
 
 func AtoiBase(s string, base string) int {
 	if len(base) < 2 {
