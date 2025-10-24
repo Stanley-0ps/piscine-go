@@ -6,7 +6,6 @@ import (
 )
 
 func main() {
-	// Check the number of arguments
 	args := os.Args[1:]
 
 	if len(args) == 0 {
@@ -19,7 +18,6 @@ func main() {
 		return
 	}
 
-	// Read and display the file content
 	filename := args[0]
 	content, err := os.ReadFile(filename)
 	if err != nil {
@@ -27,6 +25,5 @@ func main() {
 		return
 	}
 
-	// Print the file content
 	fmt.Print(string(content))
 }
