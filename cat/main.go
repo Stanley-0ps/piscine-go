@@ -38,7 +38,7 @@ func main() {
 		if err != nil {
 			printString("ERROR: " + err.Error() + "\n")
 			file.Close()
-			os.Exit()
+			os.Exit(1)
 		}
 		file.Close()
 	}
