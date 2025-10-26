@@ -8,12 +8,14 @@ import (
 
 func DealAPackOfCards(deck []int) {
 	playerCount := 4
-	cardsPerPlayer := len(deck) / playerCount
+	cardsPerPlayer := 3
 
-	for i := 0; i < playerCount; i++ {
-		fmt.Printf("Player %d: ", i+1)
+	index := 0
+	for i := 1; i <= playerCount; i++ {
+		fmt.Printf("Player %d: ", i)
 		for j := 0; j < cardsPerPlayer; j++ {
-			fmt.Printf("%d", deck[i*cardsPerPlayer+j])
+			fmt.Printf("%d", deck[index])
+			index++
 			if j < cardsPerPlayer-1 {
 				fmt.Printf(", ")
 			}
