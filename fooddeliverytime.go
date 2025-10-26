@@ -2,7 +2,7 @@ package piscine
 
 import "fmt"
 
-type food  {
+type food struct {
 	preptime int
 }
 
