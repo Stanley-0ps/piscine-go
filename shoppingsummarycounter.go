@@ -16,5 +16,6 @@ func ShoppingSummaryCounter(str string) map[string]int {
 			}
 		}
 	}
+
 	return result
 }
