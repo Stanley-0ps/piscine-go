@@ -1,7 +1,5 @@
 package piscine
 
-import "fmt"
-
 type food struct {
 	preptime int
 }
@@ -13,11 +11,9 @@ func FoodDeliveryTime(order string) int {
 		"nuggets": {preptime: 12},
 	}
 
-	item, ok := menu[order]
-	if !ok {
-		fmt.Println("404")
-		return 0
+	if item, ok := menu[order]; ok {
+		return item.preptime
 	}
 
-	return item.preptime
+	return 404
 }
